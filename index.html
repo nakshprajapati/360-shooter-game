@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stickman Shadow Typing</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Full Screen Battle Canvas -->
+    <canvas id="arenaCanvas"></canvas>
+
+    <!-- Shadow Fight Style Top Corner HUD -->
+    <div class="hud-top">
+        <div class="fighter left">
+            <div class="fighter-name">YOU</div>
+            <div class="hp-track"><div class="hp-fill player-hp" id="player-hp"></div></div>
+        </div>
+        <div class="fighter right">
+            <div class="fighter-name">STAFF MASTER</div>
+            <div class="hp-track"><div class="hp-fill enemy-hp" id="enemy-hp"></div></div>
+        </div>
+    </div>
+
+    <!-- Center Action / Fatality Callout -->
+    <div class="action-banner" id="action-banner">FATALITY</div>
+
+    <!-- Floating Typing Overlay on White Arena -->
+    <div class="typing-overlay">
+        <div class="sentence-box" id="sentence-display"></div>
+        <input type="text" id="type-input" placeholder="Start typing anywhere (Min 20 WPM)..." autocomplete="off" spellcheck="false" autofocus>
+        <div class="bottom-bar">
+            <span id="wpm-text">0 WPM (Min: 20)</span>
+            <span id="time-limit-text">Time Left: --s</span>
+            <button id="restart-btn" onclick="resetGame()">↻ Next Fight</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
